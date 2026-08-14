@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="52e4f226-5dcc-46d5-80d9-131c0eac5a05" name="Changes" comment="Phase 2 completed">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;saisudhama&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/saisudhama/Personal-Finance-Tracker.git&quot;,
+    &quot;accountId&quot;: &quot;a1a4099b-5be2-4b6a-b765-2b751b441779&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.447279344118461" />
+      <entry key="MS500" value="3.0411147933809843" />
+      <entry key="S2" value="5.284805132098434" />
+      <entry key="S5" value="6.215206442865897" />
+      <entry key="S10" value="6.588798803768767" />
+      <entry key="S30" value="6.8585082840496545" />
+      <entry key="S60" value="6.92868492731551" />
+      <entry key="M2" value="6.9642116455173815" />
+      <entry key="M5" value="7.0678388968260775" />
+      <entry key="M10" value="8.602862239908397" />
+      <entry key="M15" value="11.480563580573188" />
+      <entry key="M30" value="21.31182976677241" />
+      <entry key="H1" value="39.58032576534695" />
+      <entry key="H2" value="65.90685998329793" />
+      <entry key="H4" value="93.0035205522628" />
+      <entry key="D1" value="183.8904881839431" />
+      <entry key="W1" value="252.343245041896" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.131820751811404E-149" />
+      <entry key="S10" value="4.617164445724812E-75" />
+      <entry key="S30" value="1.6656028046461135E-25" />
+      <entry key="S60" value="4.1464747188838076E-13" />
+      <entry key="M2" value="7.199327109453028E-7" />
+      <entry key="M5" value="0.004785450361432099" />
+      <entry key="M10" value="0.09586960897355737" />
+      <entry key="M15" value="0.2629604663496699" />
+      <entry key="M30" value="0.7540107201158937" />
+      <entry key="H1" value="1.5722642132962368" />
+      <entry key="H2" value="2.890384519540385" />
+      <entry key="H4" value="4.3539751705650716" />
+      <entry key="D1" value="7.313545546731653" />
+      <entry key="W1" value="8.694062730577365" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3778586922229283" />
+      <entry key="MS500" value="3.0106946669150165" />
+      <entry key="S2" value="5.271658035755982" />
+      <entry key="S5" value="6.209039128706879" />
+      <entry key="S10" value="6.585533162852732" />
+      <entry key="S30" value="6.857375981705918" />
+      <entry key="S60" value="6.928113086083654" />
+      <entry key="M2" value="6.963924999669817" />
+      <entry key="M5" value="7.072489180990474" />
+      <entry key="M10" value="8.69844044893469" />
+      <entry key="M15" value="11.743025069312823" />
+      <entry key="M30" value="22.065005401033712" />
+      <entry key="H1" value="41.15132396103778" />
+      <entry key="H2" value="68.79573110399473" />
+      <entry key="H4" value="97.35621791820803" />
+      <entry key="D1" value="191.20362349763045" />
+      <entry key="W1" value="261.03723382050623" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GZge8zmY1KlmRKhw6UdGHEGiGf" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests in test_script.py.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/PyCharm/Personal-Finance-Tracker-Analytics&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\PyCharm\Personal-Finance-Tracker-Analytics\.claude" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-6fa658e1df1a-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.8665.369" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="52e4f226-5dcc-46d5-80d9-131c0eac5a05" name="Changes" comment="" />
+      <created>1784184602271</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784184602271</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Commiting all changes">
+      <option name="closed" value="true" />
+      <created>1784209616794</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1784209616794</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Small changes in code">
+      <option name="closed" value="true" />
+      <created>1784353274182</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1784353274182</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Commiting test scripts and frontend">
+      <option name="closed" value="true" />
+      <created>1784438615975</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1784438615975</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Commiting test scripts and frontend">
+      <option name="closed" value="true" />
+      <created>1785217773651</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1785217773652</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Phase 2 completed">
+      <option name="closed" value="true" />
+      <created>1785567787917</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1785567787917</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Commiting all changes" />
+    <MESSAGE value="Small changes in code" />
+    <MESSAGE value="Commiting test scripts and frontend" />
+    <MESSAGE value="Phase 2 completed" />
+    <option name="LAST_COMMIT_MESSAGE" value="Phase 2 completed" />
+  </component>
+</project>
